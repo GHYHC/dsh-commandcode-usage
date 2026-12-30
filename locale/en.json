@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CommandCode plan usage",
+    "description": "Shows CommandCode five-hour, weekly, and monthly usage at the bottom-right of the UI. The 128×34px collapsed capsule hides the brand and labels, showing three green/amber/red status dots with integer percentages (gray while loading, hollow gray when stale); expand it for a 184px panel with CommandCode, its plan badge, and refresh/collapse buttons on the top row, plus flat usage rows, reset countdowns, period cost, and remaining credits. Drag the capsule or the expanded header to move it; the position is saved in the browser and clamped when the window resizes. Queries use the DSH credential COMMANDCODE_API_KEY; the key stays on the Host. Disabling the plugin stops refreshes and hides the panel."
+  }
+}

@@ -1,0 +1,6 @@
+- insert:
+    - id: commandcode-usage
+      name: '@ghyhc/dsh-commandcode-usage'
+      config:
+        refreshMs: 15000
+        credential: COMMANDCODE_API_KEY

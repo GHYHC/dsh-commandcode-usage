@@ -1,0 +1,61 @@
+{
+  "name": "@ghyhc/dsh-commandcode-usage",
+  "version": "1.0.0",
+  "description": "Real-time CommandCode plan usage (5-hour, weekly, monthly) in a draggable capsule for DeepSeek Harness.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "commandcode",
+    "quota",
+    "usage",
+    "monitor"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GHYHC/dsh-commandcode-usage.git"
+  },
+  "homepage": "https://github.com/GHYHC/dsh-commandcode-usage#readme",
+  "bugs": {
+    "url": "https://github.com/GHYHC/dsh-commandcode-usage/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  }
+}
